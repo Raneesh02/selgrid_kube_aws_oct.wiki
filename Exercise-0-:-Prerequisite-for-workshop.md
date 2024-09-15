@@ -100,7 +100,15 @@ _Make sure to choose closes region in top right corner. This will have billing/ 
 2. Create a new user with programmatic access.
 3. Generate an **Access Key ID** and **Secret Access Key** for use with AWS CLI or SDK.
 
----
+***
+
+## If All of above is working. Congo your prerequisite is done. Lets see you on workshop day. 
+### if you want there are some good reads at the end
+
+***
+
+
+
 
 ## Recommended System Specifications
 
@@ -128,4 +136,68 @@ To efficiently run all the required software for this QA Infra workshop, includi
 ---
 
 With these specifications, you'll be able to run Docker Desktop, Kubernetes, Helm and Git tools smoothly, along with any demo applications required for the workshop.
+
+---
+
+## Recommended Pre-Reads for QA Infra Workshop
+
+To get the most out of the QA Infra Workshop, it's beneficial to familiarize yourself with the following concepts and tools. These resources will help you understand the core technologies we will be using.
+
+### 1. **Version Control with Git and GitHub**
+   - [Pro Git Book (Chapters 1-3)](https://git-scm.com/book/en/v2)
+   - [GitHub Docs: Getting Started](https://docs.github.com/en/get-started)
+   - Key Concepts:
+     - Version control basics
+     - Cloning, pulling, and pushing code
+     - GitHub Actions overview
+
+### 2. **Containers and Docker**
+   - [Docker Overview: What is Docker?](https://docs.docker.com/get-started/overview/)
+   - [Docker Tutorial: Get Started](https://docs.docker.com/get-started/)
+   - Key Concepts:
+     - What are containers and why they are useful?
+     - Building and running Docker containers
+     - Docker Compose and orchestration basics
+
+## 3. **Kubernetes Fundamentals**
+   - [Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
+   - [Understanding Kubernetes Architecture](https://kubernetes.io/docs/concepts/overview/components/)
+   - [Crash Course Kubernetes youtube](https://www.youtube.com/watch?v=X48VuDVv0do)
+
+   - Key Concepts:
+     - What is Kubernetes?
+     - Deploying applications in a Kubernetes cluster
+     - Pods, services, and deployments
+
+## 4. **Helm - Kubernetes Package Manager**
+   - [Helm Docs: Introduction](https://helm.sh/docs/intro/)
+   - [How Helm Works](https://helm.sh/docs/intro/using_helm/)
+   - Key Concepts:
+     - What is Helm and how it simplifies Kubernetes management?
+     - Installing and using Helm charts
+     - Working with Helm repositories
+
+## 5. **AWS (Amazon Web Services) Basics**
+   - [AWS Cloud Fundamentals](https://aws.amazon.com/getting-started/cloud-fundamentals/)
+   - [AWS EC2 Introduction](https://aws.amazon.com/ec2/getting-started/)
+   - [EKS Documentation](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)
+   - Key Concepts:
+     - Creating and managing AWS accounts
+     - Launching an EC2 instance
+     - Understanding IAM roles and access keys
+     - EKS Basic idea
+
+## 6. **CI/CD Concepts**
+   - [Continuous Integration and Delivery with GitHub Actions](https://docs.github.com/en/actions/learn-github-actions/introduction-to-github-actions)
+   - Key Concepts:
+     - Building simple pipelines using GitHub Actions
+     - Running tests in a CI/CD environment
+
+---
+
+These resources will provide you with a solid foundation to confidently follow along and participate in the workshop activities. Make sure to review the key concepts for each tool!
+
+---
+
+### Be Ready for Action on the workshop day!!!
 
