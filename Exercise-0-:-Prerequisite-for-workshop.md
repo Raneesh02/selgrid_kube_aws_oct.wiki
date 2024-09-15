@@ -99,3 +99,33 @@ _Make sure to choose closes region in top right corner. This will have billing/ 
 1. Navigate to the IAM Console in AWS.
 2. Create a new user with programmatic access.
 3. Generate an **Access Key ID** and **Secret Access Key** for use with AWS CLI or SDK.
+
+---
+
+## Recommended System Specifications
+
+To efficiently run all the required software for this QA Infra workshop, including Docker Desktop, Kubernetes, Git, and Helm , the following system specifications are recommended:
+
+### 1. **Operating System**
+   - **Windows:** Windows 10 (64-bit) or higher
+   - **macOS:** macOS 11.0 (Big Sur) or higher
+
+### 2. **Processor (CPU)**
+   - **Recommended:** Quad-core processor or higher (Intel i5, i7 / AMD Ryzen 5, 7)
+   - **Minimum:** Dual-core processor (Intel i3 / AMD Ryzen 3)
+
+### 3. **Memory (RAM)**
+   - **Recommended:** 16 GB or higher (to comfortably run multiple containers and local Kubernetes)
+   - **Minimum:** 8 GB (for basic usage and testing, but performance may be slower)
+
+### 4. **Storage (Disk Space)**
+   - **Recommended:** SSD with at least 256 GB of free space
+   - **Minimum:** 100 GB free space (Docker containers, Kubernetes images, and tools like Helm and Git require storage)
+
+### 5. **Graphics**
+   - No specific requirements for QA infrastructure, but a dedicated GPU helps with overall system performance.
+
+---
+
+With these specifications, you'll be able to run Docker Desktop, Kubernetes, Helm and Git tools smoothly, along with any demo applications required for the workshop.
+
