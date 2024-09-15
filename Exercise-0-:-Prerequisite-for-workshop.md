@@ -11,77 +11,43 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 - **Sign Up / Log In:**  
   Ensure you have an active [GitHub](https://github.com) account.
 
-- **Check GitHub Actions Usage:**  
+- **Check GitHub Actions Usage:**   (If you have never used it, don't worry you would have the free minutes)
   Ensure you have sufficient GitHub Actions minutes. You can check this by:
   - Navigating to your GitHub repository
   - Click on **Settings** > **Actions** > **Usage**
 
 ---
 
-### 2. Git Setup
+### 2. Local Repo Setup
+Login to github and fork this repository  : https://github.com/Raneesh02/selgrid_kube_aws_oct 
 
-- **Windows:**
-  1. Download and install Git from [Git for Windows](https://git-scm.com/download/win).
-  2. Open Git Bash and configure Git:
-     ```bash
-     git config --global user.name "Your Name"
-     git config --global user.email "youremail@example.com"
-     ```
-  3. Clone a repository, pull and push to ensure everything is set up:
-     ```bash
-     git clone https://github.com/your-username/your-repo.git
-     cd your-repo
-     git pull
-     git push
-     ```
+![image](https://github.com/user-attachments/assets/396a9638-5dc3-448a-96c3-bfd26ffca862)
 
-- **macOS:**
-  1. Install Git using Xcode Command Line Tools:
-     ```bash
-     xcode-select --install
-     ```
-  2. Configure Git:
-     ```bash
-     git config --global user.name "Your Name"
-     git config --global user.email "youremail@example.com"
-     ```
-  3. Clone a repository, pull, and push:
-     ```bash
-     git clone https://github.com/your-username/your-repo.git
-     cd your-repo
-     git pull
-     git push
-     ```
+Above step will create a copy of above repo and add it in your github repositories.
+
+Follow readme in the same repo for local repo setup, You should be able to do pull/ push in the forked repo
+
 
 ---
 
 ### 3. Docker Desktop Installation
 
-- **Windows:**
-  1. Download and install [Docker Desktop](https://www.docker.com/products/docker-desktop) for Windows.
+- **Download and run a docker container :**
+  1. Download and install [Docker Desktop](https://www.docker.com/products/docker-desktop) for your operating system.
   2. Run the Docker Desktop application.
   3. Test by running a demo container:
      ```bash
      docker run hello-world
      ```
 
-- **macOS:**
-  1. Download and install [Docker Desktop](https://www.docker.com/products/docker-desktop) for macOS.
-  2. Launch Docker Desktop.
-  3. Test with a demo container:
-     ```bash
-     docker run hello-world
-     ```
+For windows virtualisation issues : https://support.hp.com/in-en/document/ish_5637142-5637191-16 
 
 ---
 
 ### 4. Install `kubectl` and Start Local Kubernetes Cluster
 
 - **Windows:**
-  1. Install `kubectl` using PowerShell:
-     ```bash
-     choco install kubernetes-cli
-     ```
+  1. Install `kubectl` : https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
   2. Start the local Kubernetes cluster in Docker Desktop:
      - Open Docker Desktop settings
      - Enable Kubernetes under **Kubernetes** tab
@@ -91,10 +57,7 @@ To follow this workshop, you need to set up a few tools and ensure your environm
      ```
 
 - **macOS:**
-  1. Install `kubectl`:
-     ```bash
-     brew install kubectl
-     ```
+  1. Install `kubectl`:  https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/
   2. Enable Kubernetes in Docker Desktop settings.
   3. Verify the cluster:
      ```bash
@@ -105,11 +68,8 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 
 ### 5. Install Helm and Test with a Demo Chart
 
-- **Windows:**
-  1. Install Helm using PowerShell:
-     ```bash
-     choco install kubernetes-helm
-     ```
+- **Install and verity helm:**
+  1. Install Helm using PowerShell: https://helm.sh/docs/intro/install/
   2. Verify Helm installation:
      ```bash
      helm version
@@ -120,20 +80,6 @@ To follow this workshop, you need to set up a few tools and ensure your environm
      helm install my-nginx bitnami/nginx
      ```
 
-- **macOS:**
-  1. Install Helm:
-     ```bash
-     brew install helm
-     ```
-  2. Verify Helm:
-     ```bash
-     helm version
-     ```
-  3. Install a demo chart:
-     ```bash
-     helm repo add bitnami https://charts.bitnami.com/bitnami
-     helm install my-nginx bitnami/nginx
-     ```
 
 ---
 
@@ -143,6 +89,8 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 2. Enable billing by adding a valid payment method.
 3. Launch an EC2 instance:
    - Go to the AWS Management Console, select **EC2**, and follow the steps to spin up a machine.
+
+_Make sure to choose closes region in top right corner. This will have billing/ speed impacts_
 
 ---
 
