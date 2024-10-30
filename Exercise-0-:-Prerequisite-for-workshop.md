@@ -14,7 +14,11 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 - **Check GitHub Actions Usage:**   (If you have never used it, don't worry you would have the free minutes)
   Ensure you have sufficient GitHub Actions minutes. You can check this by:
   - Navigating to your GitHub repository
-  - Click on **Settings** > **Actions** > **Usage**
+  - Click on **Settings** > **Billing and plans** > **Plans and usage**
+  - Scroll down to Actions
+
+<img width="1349" alt="Screenshot 2024-10-30 at 8 44 11 PM" src="https://github.com/user-attachments/assets/5b9b5244-c7b3-4f04-b2ad-703ccdf1ccd6">
+
 
 ---
 
