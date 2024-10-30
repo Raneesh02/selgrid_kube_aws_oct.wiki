@@ -6,7 +6,7 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 
 ---
 
-### 1. GitHub Account and GitHub Actions
+### 1. GitHub Account and Check GitHub Actions usage
 
 - **Sign Up / Log In:**  
   Ensure you have an active [GitHub](https://github.com) account.
@@ -19,6 +19,7 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 
 <img width="1349" alt="Screenshot 2024-10-30 at 8 44 11 PM" src="https://github.com/user-attachments/assets/5b9b5244-c7b3-4f04-b2ad-703ccdf1ccd6">
 
+_As per the estimate, we should use less than 100 minutes of this , so it should be good if you are having more than that_
 
 ---
 
@@ -29,8 +30,9 @@ Login to github and fork this repository  : https://github.com/Raneesh02/selgrid
 
 Above step will create a copy of above repo and add it in your github repositories.
 
-Follow readme in the same repo for local repo setup, You should be able to do pull/ push in the forked repo
+Follow readme in the forked repo for local repo setup, you should be able to execute the test cases
 
+You should be able to do pull/ push in the forked repo. Try adding / Changing a file and pushing it to your repo.
 
 ---
 
@@ -88,13 +90,17 @@ For windows virtualisation issues : https://support.hp.com/in-en/document/ish_56
 ---
 
 ### 6. AWS Account Setup
+**This section will cost you real money. if you close the instance within an hour it will cost less than 50 INR**
 
 1. Register for an [AWS Account](https://aws.amazon.com).
 2. Enable billing by adding a valid payment method.
-3. Launch an EC2 instance:
-   - Go to the AWS Management Console, select **EC2**, and follow the steps to spin up a machine.
+3. Check if you can launch an EC2 instance:
+   - Go to the AWS Management Console, select **EC2**, choose any image or cpu config and follow the steps to spin up a machine.
+   - This is just to get you aware of the console and see if you can launch a instance
 
-_Make sure to choose closes region in top right corner. This will have billing/ speed impacts_
+### Make sure you stop the running EC2 instance as it will cost more money if you forget ( I got to know this the wrong way ;) )
+
+_Make sure to choose closest region in top right corner. This will have billing/ speed impacts. For example for India - ap-south-1 for mumbai_
 
 ---
 
@@ -107,10 +113,8 @@ _Make sure to choose closes region in top right corner. This will have billing/ 
 ***
 
 ## If All of above is working. Congo your prerequisite is done. Lets see you on workshop day. 
-### if you want there are some good reads at the end
 
 ***
-
 
 
 
@@ -153,7 +157,6 @@ To get the most out of the QA Infra Workshop, it's beneficial to familiarize you
    - Key Concepts:
      - Version control basics
      - Cloning, pulling, and pushing code
-     - GitHub Actions overview
 
 ### 2. **Containers and Docker**
    - [Docker Overview: What is Docker?](https://docs.docker.com/get-started/overview/)
@@ -166,7 +169,7 @@ To get the most out of the QA Infra Workshop, it's beneficial to familiarize you
 ## 3. **Kubernetes Fundamentals**
    - [Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
    - [Understanding Kubernetes Architecture](https://kubernetes.io/docs/concepts/overview/components/)
-   - [Crash Course Kubernetes youtube](https://www.youtube.com/watch?v=X48VuDVv0do)
+   - [Crash Course Kubernetes youtube](https://www.youtube.com/watch?v=X48VuDVv0do) (I found this super useful)
 
    - Key Concepts:
      - What is Kubernetes?
