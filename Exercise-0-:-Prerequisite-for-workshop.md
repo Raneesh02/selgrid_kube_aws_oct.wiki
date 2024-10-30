@@ -1,4 +1,4 @@
-# QA Infra Workshop - Prereq setup guide
+# QA Infra Workshop - 7 Step Prereq setup guide
 
 ## Prerequisites
 
