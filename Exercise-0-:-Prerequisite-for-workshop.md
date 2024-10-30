@@ -1,4 +1,4 @@
-# QA Infra Workshop - Local Setup Guide
+# QA Infra Workshop - Prereq setup guide
 
 ## Prerequisites
 
