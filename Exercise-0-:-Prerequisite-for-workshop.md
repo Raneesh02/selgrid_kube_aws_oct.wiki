@@ -61,6 +61,11 @@ For windows virtualisation issues : https://support.hp.com/in-en/document/ish_56
      ```bash
      kubectl cluster-info
      ```
+     If Kubernetes is running correctly, you should see output similar to:
+     ```
+     Kubernetes control plane is running at https://localhost:6443
+     CoreDNS is running at https://localhost:6443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
+     ```
 
 - **macOS:**
   1. Install `kubectl`:  https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/
@@ -101,12 +106,14 @@ For windows virtualisation issues : https://support.hp.com/in-en/document/ish_56
    - Go to the AWS Management Console, select **EC2**
    - create a key value pair if you don't have already
 
+Follow this if above is not clear: https://appinventiv.com/blog/steps-to-launch-aws-ec2-instance/
+
 <img width="778" alt="Screenshot 2024-10-30 at 9 15 21 PM" src="https://github.com/user-attachments/assets/f308bae6-27dd-4790-88d8-cee5b1a5a906">
 
 
 <img width="1463" alt="Screenshot 2024-10-30 at 9 22 50 PM" src="https://github.com/user-attachments/assets/dc99c41b-44e0-42d8-8132-f5a32b69c4a3">
 
-### Make sure you stop the running EC2 instance as it will cost more money if you forget ( I got to know this the wrong way ;) )
+### Make sure you stop the running EC2 instance as it will cost more money if you forget ( I got to know this the hard way ;) )
 
 _Make sure to choose closest region in top right corner. This will have billing/ speed impacts. For example for India - ap-south-1 for mumbai_
 
@@ -117,6 +124,8 @@ _Make sure to choose closest region in top right corner. This will have billing/
 1. Search IAM in AWS console top search bar and navigate to IAM
 2. Go to Manage Access keys and create a new user with programmatic access.
 3. Generate an **Access Key ID** and **Secret Access Key** for use with AWS CLI or SDK.
+
+Follow this if above was not clear : https://docs.aws.amazon.com/IAM/latest/UserGuide/access-key-self-managed.html#Using_CreateAccessKey 
 
 <img width="728" alt="Screenshot 2024-10-30 at 9 21 22 PM" src="https://github.com/user-attachments/assets/7839b159-ad8f-4a76-8a9d-0e1e819e731d">
 
