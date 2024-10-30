@@ -92,11 +92,19 @@ For windows virtualisation issues : https://support.hp.com/in-en/document/ish_56
 ### 6. AWS Account Setup
 **This section will cost you real money. if you close the instance within an hour it will cost less than 50 INR**
 
-1. Register for an [AWS Account](https://aws.amazon.com).
-2. Enable billing by adding a valid payment method.
+1. Register for an [AWS Account](https://aws.amazon.com/resources/create-account/).
+2. Enable billing by adding a valid payment method (we will be using paid tier services).
 3. Check if you can launch an EC2 instance:
-   - Go to the AWS Management Console, select **EC2**, choose any image or cpu config and follow the steps to spin up a machine.
-   - This is just to get you aware of the console and see if you can launch a instance
+   - Go to the AWS Management Console, select **EC2**
+   - select ubuntu in image type
+   - select instance t3.medium (this is a paid tier instance, we will be using same for our workshop as well)
+   - Go to the AWS Management Console, select **EC2**
+   - create a key value pair if you don't have already
+
+<img width="778" alt="Screenshot 2024-10-30 at 9 15 21 PM" src="https://github.com/user-attachments/assets/f308bae6-27dd-4790-88d8-cee5b1a5a906">
+
+
+<img width="1463" alt="Screenshot 2024-10-30 at 9 22 50 PM" src="https://github.com/user-attachments/assets/dc99c41b-44e0-42d8-8132-f5a32b69c4a3">
 
 ### Make sure you stop the running EC2 instance as it will cost more money if you forget ( I got to know this the wrong way ;) )
 
@@ -106,13 +114,16 @@ _Make sure to choose closest region in top right corner. This will have billing/
 
 ### 7. Generate IAM Access Key and Secret
 
-1. Navigate to the IAM Console in AWS.
-2. Create a new user with programmatic access.
+1. Search IAM in AWS console top search bar and navigate to IAM
+2. Go to Manage Access keys and create a new user with programmatic access.
 3. Generate an **Access Key ID** and **Secret Access Key** for use with AWS CLI or SDK.
+
+<img width="728" alt="Screenshot 2024-10-30 at 9 21 22 PM" src="https://github.com/user-attachments/assets/7839b159-ad8f-4a76-8a9d-0e1e819e731d">
+
 
 ***
 
-## If All of above is working. Congo your prerequisite is done. Lets see you on workshop day. 
+## If All of above is done. Congo!!! your prerequisite is done. Lets see you on workshop day. 
 
 ***
 
@@ -185,13 +196,12 @@ To get the most out of the QA Infra Workshop, it's beneficial to familiarize you
      - Working with Helm repositories
 
 ## 5. **AWS (Amazon Web Services) Basics**
-   - [AWS Cloud Fundamentals](https://aws.amazon.com/getting-started/cloud-fundamentals/)
+   - [AWS Cloud Fundamentals](https://www.geeksforgeeks.org/aws-tutorial/) (This is much detailed, just give it a cursory reading)
    - [AWS EC2 Introduction](https://aws.amazon.com/ec2/getting-started/)
    - [EKS Documentation](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)
    - Key Concepts:
      - Creating and managing AWS accounts
      - Launching an EC2 instance
-     - Understanding IAM roles and access keys
      - EKS Basic idea
 
 ## 6. **CI/CD Concepts**
