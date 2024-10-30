@@ -110,8 +110,9 @@ Follow this if above is not clear: https://appinventiv.com/blog/steps-to-launch-
 
 <img width="778" alt="Screenshot 2024-10-30 at 9 15 21 PM" src="https://github.com/user-attachments/assets/f308bae6-27dd-4790-88d8-cee5b1a5a906">
 
+it will take 3-5 minutes to get the instance up and running with status check complete
 
-<img width="1463" alt="Screenshot 2024-10-30 at 9 22 50 PM" src="https://github.com/user-attachments/assets/dc99c41b-44e0-42d8-8132-f5a32b69c4a3">
+<img width="778" alt="Screenshot 2024-10-30 at 9 22 50 PM" src="https://github.com/user-attachments/assets/dc99c41b-44e0-42d8-8132-f5a32b69c4a3">
 
 ### Make sure you stop the running EC2 instance as it will cost more money if you forget ( I got to know this the hard way ;) )
 
