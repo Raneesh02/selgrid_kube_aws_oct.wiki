@@ -6,7 +6,7 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 
 ---
 
-### 1. GitHub Account and GitHub Actions usage at least 100 minutes
+### 1. GitHub Account and GitHub Actions usage => at least 100 minutes
 
 - **Sign Up / Log In:**  
   Ensure you have an active [GitHub](https://github.com) account.
@@ -19,18 +19,18 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 
 <img width="1349" alt="Screenshot 2024-10-30 at 8 44 11 PM" src="https://github.com/user-attachments/assets/5b9b5244-c7b3-4f04-b2ad-703ccdf1ccd6">
 
-_As per the estimate, we should use less than 100 minutes of this , so it should be good if you are having more than that_
+_As per my estimate, we should be using less than 100 minutes of this, so it is good if you are having more than that_
 
 ---
 
 ### 2. Local Repo Setup
-Login to github and fork this repository  : https://github.com/Raneesh02/selgrid_kube_aws_oct 
+Log in to GitHub and fork this repository: https://github.com/Raneesh02/selgrid_kube_aws_oct 
 
 ![image](https://github.com/user-attachments/assets/396a9638-5dc3-448a-96c3-bfd26ffca862)
 
-Above step will create a copy of above repo and add it in your github repositories.
+The above step will create a copy of the above repo and add it to your GitHub repositories.
 
-Follow readme in the forked repo for local repo setup, you should be able to execute the test cases
+Follow the readme in the forked repo for local repo setup, you should be able to execute the test cases
 
 You should be able to do pull/ push in the forked repo. Try adding / Changing a file and pushing it to your repo.
 
@@ -38,7 +38,7 @@ You should be able to do pull/ push in the forked repo. Try adding / Changing a 
 
 ### 3. Docker Desktop Installation
 
-- **Download and run a docker container :**
+- **Download and run a docker container:**
   1. Download and install [Docker Desktop](https://www.docker.com/products/docker-desktop) for your operating system.
   2. Run the Docker Desktop application.
   3. Test by running a demo container:
@@ -46,14 +46,14 @@ You should be able to do pull/ push in the forked repo. Try adding / Changing a 
      docker run hello-world
      ```
 
-For windows virtualisation issues : https://support.hp.com/in-en/document/ish_5637142-5637191-16 
+For Windows virtualization issues : https://support.hp.com/in-en/document/ish_5637142-5637191-16 
 
 ---
 
-### 4. Install `kubectl` and Start Local Kubernetes Cluster
+### 4. Install `kubectl` and Start the Local Kubernetes Cluster
 
 - **Windows:**
-  1. Install `kubectl` : https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
+  1. Install `kubectl`: https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
   2. Start the local Kubernetes cluster in Docker Desktop:
      - Open Docker Desktop settings
      - Enable Kubernetes under **Kubernetes** tab
@@ -79,8 +79,8 @@ For windows virtualisation issues : https://support.hp.com/in-en/document/ish_56
 
 ### 5. Install Helm and Test with a Demo Chart
 
-- **Install and verity helm:**
-  1. Install Helm : https://helm.sh/docs/intro/install/
+- **Install and verify helm:**
+  1. Install Helm: https://helm.sh/docs/intro/install/
   2. Verify Helm installation:
      ```bash
      helm version
@@ -98,42 +98,42 @@ For windows virtualisation issues : https://support.hp.com/in-en/document/ish_56
 **This section will cost you real money. if you close the instance within an hour it will cost less than 50 INR**
 
 1. Register for an [AWS Account](https://aws.amazon.com/resources/create-account/).
-2. Enable billing by adding a valid payment method (we will be using paid tier services).
+2. Enable billing by adding a valid payment method (we will be using paid-tier services).
 3. Check if you can launch an EC2 instance:
    - Go to the AWS Management Console, select **EC2**
    - select ubuntu in image type
    - select instance t3.medium (this is a paid tier instance, we will be using same for our workshop as well)
    - Go to the AWS Management Console, select **EC2**
-   - create a key value pair if you don't have already
+   - create a key-value pair if you don't have already
 
-Follow this if above is not clear: https://appinventiv.com/blog/steps-to-launch-aws-ec2-instance/
+Follow this if the above is not clear: https://appinventiv.com/blog/steps-to-launch-aws-ec2-instance/
 
 <img width="778" alt="Screenshot 2024-10-30 at 9 15 21 PM" src="https://github.com/user-attachments/assets/f308bae6-27dd-4790-88d8-cee5b1a5a906">
 
-it will take 3-5 minutes to get the instance up and running with status check complete
+it will take 3-5 minutes to get the instance up and running with the status check complete
 
 <img width="778" alt="Screenshot 2024-10-30 at 9 22 50 PM" src="https://github.com/user-attachments/assets/dc99c41b-44e0-42d8-8132-f5a32b69c4a3">
 
 ### Make sure you stop the running EC2 instance as it will cost more money if you forget ( I got to know this the hard way ;) )
 
-_Make sure to choose closest region in top right corner. This will have billing/ speed impacts. For example for India - ap-south-1 for mumbai_
+_Make sure to choose the closest region to you in the top right corner. This will have billing/ speed impacts. For example for India - ap-south-1 for Mumbai_
 
 ---
 
 ### 7. Generate IAM Access Key and Secret
 
-1. Search IAM in AWS console top search bar and navigate to IAM
+1. Search IAM in the AWS console top search bar and navigate to IAM
 2. Go to Manage Access keys and create a new user with programmatic access.
 3. Generate an **Access Key ID** and **Secret Access Key** for use with AWS CLI or SDK.
 
-Follow this if above was not clear : https://docs.aws.amazon.com/IAM/latest/UserGuide/access-key-self-managed.html#Using_CreateAccessKey 
+Follow this if the above is not clear: https://docs.aws.amazon.com/IAM/latest/UserGuide/access-key-self-managed.html#Using_CreateAccessKey 
 
 <img width="728" alt="Screenshot 2024-10-30 at 9 21 22 PM" src="https://github.com/user-attachments/assets/7839b159-ad8f-4a76-8a9d-0e1e819e731d">
 
 
 ***
 
-## If All of above is done. Congo!!! your prerequisite is done. Lets see you on workshop day. 
+## If All of the above is done. Congo!!! your prerequisite is done. Let's see you on the workshop day. 
 
 ***
 
@@ -141,7 +141,7 @@ Follow this if above was not clear : https://docs.aws.amazon.com/IAM/latest/User
 
 ## Recommended System Specifications
 
-To efficiently run all the required software for this QA Infra workshop, including Docker Desktop, Kubernetes, Git, and Helm , the following system specifications are recommended:
+To efficiently run all the required software for this QA Infra workshop, including Docker Desktop, Kubernetes, Git, and Helm, the following system specifications are recommended:
 
 ### 1. **Operating System**
    - **Windows:** Windows 10 (64-bit) or higher
@@ -164,7 +164,7 @@ To efficiently run all the required software for this QA Infra workshop, includi
 
 ---
 
-With these specifications, you'll be able to run Docker Desktop, Kubernetes, Helm and Git tools smoothly, along with any demo applications required for the workshop.
+With these specifications, you'll be able to run Docker Desktop, Kubernetes, Helm, and Git tools smoothly, along with any demo applications required for the workshop.
 
 ---
 
