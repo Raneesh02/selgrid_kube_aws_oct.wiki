@@ -6,7 +6,7 @@ To follow this workshop, you need to set up a few tools and ensure your environm
 
 ---
 
-### 1. GitHub Account and Check GitHub Actions usage
+### 1. GitHub Account and GitHub Actions usage at least 100 minutes
 
 - **Sign Up / Log In:**  
   Ensure you have an active [GitHub](https://github.com) account.
@@ -75,7 +75,7 @@ For windows virtualisation issues : https://support.hp.com/in-en/document/ish_56
 ### 5. Install Helm and Test with a Demo Chart
 
 - **Install and verity helm:**
-  1. Install Helm using PowerShell: https://helm.sh/docs/intro/install/
+  1. Install Helm : https://helm.sh/docs/intro/install/
   2. Verify Helm installation:
      ```bash
      helm version
