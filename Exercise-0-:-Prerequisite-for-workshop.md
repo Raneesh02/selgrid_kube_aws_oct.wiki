@@ -47,9 +47,13 @@ You should be able to do pull/ push in the forked repo. Try adding / Changing a 
      ```
 
 For Windows virtualization issues, do below steps in sequential order : 
-1.Enable virtualization through bios -  https://support.hp.com/in-en/document/ish_5637142-5637191-16 
-2.Enable windows hyper v feature - https://www.bdrsuite.com/blog/how-to-enable-hyper-v-in-windows-11-and-windows-server-2022/#client 
 
+1. Enable virtualization through bios -  https://support.hp.com/in-en/document/ish_5637142-5637191-16 
+
+2. Enable Windows hyper v feature - https://www.bdrsuite.com/blog/how-to-enable-hyper-v-in-windows-11-and-windows-server-2022/#client 
+
+### The above one is the most important step for 1st day of our workshop, Please make sure this step is done.
+ 
 ---
 
 ### 4. Install `kubectl` and Start the Local Kubernetes Cluster
