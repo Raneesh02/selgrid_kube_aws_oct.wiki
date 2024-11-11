@@ -102,6 +102,8 @@ and let me know which worked for you
      helm install my-nginx bitnami/nginx
      ```
 
+output should be like this : 
+
 
 ---
 
