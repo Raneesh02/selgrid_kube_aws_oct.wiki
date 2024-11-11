@@ -52,6 +52,11 @@ For Windows virtualization issues, do below steps in sequential order :
 
 2. Enable Windows hyper v feature - https://www.bdrsuite.com/blog/how-to-enable-hyper-v-in-windows-11-and-windows-server-2022/#client 
 
+if above setting is not found then do check: 
+https://answers.microsoft.com/en-us/windows/forum/all/missing-optional-features-in-setting-apps-menu-of/31d62e37-ce5c-40cc-bdf3-73b67293c9bb
+
+and let me know which worked for you
+
 ### The above one is the most important step for 1st day of our workshop, Please make sure this step is done.
  
 ---
