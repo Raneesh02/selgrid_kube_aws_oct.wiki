@@ -104,6 +104,12 @@ and let me know which worked for you
 
 output should be like this : 
 
+```
+Name:
+Namespace:
+State: deployed
+
+```
 
 ---
 
