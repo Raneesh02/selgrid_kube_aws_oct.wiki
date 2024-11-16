@@ -53,7 +53,7 @@
          spec:
            containers:
            - name: selenium-hub
-             image: selenium/hub:4.17.0-20240123
+             image: selenium/hub:4.7.2-20221219
              ports:
              - containerPort: 4444
              env:
