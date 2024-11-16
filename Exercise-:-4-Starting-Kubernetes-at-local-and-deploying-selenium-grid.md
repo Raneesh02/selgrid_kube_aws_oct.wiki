@@ -146,42 +146,33 @@ This step sets up a LoadBalancer service that exposes the Selenium Grid hub on p
    - Create a file named `selenium-node-chrome-deployment.yaml` with the following content:
      ```yaml
      apiVersion: apps/v1
-     kind: Deployment
-     metadata:
-       name: selenium-node-chrome
-     spec:
-       replicas: 1
-       selector:
-         matchLabels:
-           app: selenium-node-chrome
-       template:
-         metadata:
-           labels:
-             app: selenium-node-chrome
-         spec:
-           containers:
-           - name: selenium-node-chrome
-             image: selenium/node-chrome:latest
-             env:
-             - name: TZ
-               value: Asia/Kolkata
-             - name: SE_NODE_MAX_SESSIONS
-               value: "1"
-             - name: SE_NODE_SESSION_TIMEOUT
-               value: "21600"
-             - name: SE_NODE_OVERRIDE_MAX_SESSIONS
-               value: "true"
-             - name: SE_OPTS
-               value: --log-level FINE
-             - name: SE_EVENT_BUS_HOST
-               value: selenium-hub-service.default.svc.cluster.local
-             - name: SE_EVENT_BUS_PUBLISH_PORT
-               value: "4442"
-             - name: SE_EVENT_BUS_SUBSCRIBE_PORT
-               value: "4443"
-             ports:
-             - containerPort: 5555
+kind: Deployment
+metadata:
+  name: selenium-node-chrome
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: selenium-node-chrome
+  template:
+    metadata:
+      labels:
+        app: selenium-node-chrome
+    spec:
+      containers:
+        - name: selenium-node-chrome
+          image: seleniarm/node-chromium:latest
+          env:
+            - name: SE_OPTS
+              value: --log-level FINE
+            - name: SE_EVENT_BUS_HOST
+              value: selenium-hub-service.default.svc.cluster.local
+            - name: SE_EVENT_BUS_PUBLISH_PORT
+              value: "4442"
+            - name: SE_EVENT_BUS_SUBSCRIBE_PORT
+              value: "4443"
      ```
+
 > Note : For Mac, change chrome Image to `seleniarm/node-chromium:latest`
 
 
