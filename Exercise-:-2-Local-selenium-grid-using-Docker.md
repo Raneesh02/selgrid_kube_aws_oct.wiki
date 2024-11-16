@@ -72,5 +72,7 @@ Go to src/main/java/Base/DriverManager.java and comment headless execution line 
 
 Do the execution via command `mvn test` and view the execution on [http://localhost:4444/ui/#/sessions](http://localhost:4444/ui/#/sessions) 
 
+password is : 'secret' all lowercase
+
 ## Step 4: Go to docker desktop and stop the running container
 
