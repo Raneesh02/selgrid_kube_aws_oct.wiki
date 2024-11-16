@@ -165,16 +165,16 @@ spec:
     spec:
       containers:
         - name: selenium-node-chrome
-          image: selenium/node-chromium:latest
+          image: selenium/node-chrome:latest
           env:
-            - name: SE_OPTS
-              value: --log-level FINE
             - name: SE_EVENT_BUS_HOST
               value: selenium-hub-service.default.svc.cluster.local
             - name: SE_EVENT_BUS_PUBLISH_PORT
               value: "4442"
             - name: SE_EVENT_BUS_SUBSCRIBE_PORT
               value: "4443"
+
+
 ```
 
    - Deploy the node using:
