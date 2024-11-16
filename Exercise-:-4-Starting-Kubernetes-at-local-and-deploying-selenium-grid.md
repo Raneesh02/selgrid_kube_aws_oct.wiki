@@ -144,7 +144,11 @@ This step sets up a LoadBalancer service that exposes the Selenium Grid hub on p
 
 7. **Start the Selenium Node:**
    - Create a file named `selenium-node-chrome-deployment.yaml` with the following content:
-     ```yaml
+     
+
+> Note : For Mac, change chrome Image to `seleniarm/node-chromium:latest`
+
+```yaml
      apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -161,7 +165,7 @@ spec:
     spec:
       containers:
         - name: selenium-node-chrome
-          image: seleniarm/node-chromium:latest
+          image: selenium/node-chromium:latest
           env:
             - name: SE_OPTS
               value: --log-level FINE
@@ -171,10 +175,7 @@ spec:
               value: "4442"
             - name: SE_EVENT_BUS_SUBSCRIBE_PORT
               value: "4443"
-     ```
-
-> Note : For Mac, change chrome Image to `seleniarm/node-chromium:latest`
-
+```
 
    - Deploy the node using:
      ```bash
