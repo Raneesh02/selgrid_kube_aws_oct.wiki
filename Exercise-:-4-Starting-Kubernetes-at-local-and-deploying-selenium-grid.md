@@ -36,32 +36,32 @@
 
 5. **Create a Selenium Grid Deployment for the Hub:**
    - Create a file named `selenium-hub-deployment.yaml` with the following content:
-     ```yaml
-     apiVersion: apps/v1
-     kind: Deployment
-     metadata:
-       name: selenium-hub-deployment
-     spec:
-       replicas: 1
-       selector:
-         matchLabels:
-           app: selenium-hub
-       template:
-         metadata:
-           labels:
-             app: selenium-hub
-         spec:
-           containers:
-           - name: selenium-hub
-             image: selenium/hub:4.17.0-20240123
-             ports:
-             - containerPort: 4444
-             env:
-             - name: SE_EVENT_BUS_PUBLISH_PORT
-               value: "4442"
-             - name: SE_EVENT_BUS_SUBSCRIBE_PORT
-               value: "4443"
-     ```
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: selenium-hub-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: selenium-hub
+  template:
+    metadata:
+      labels:
+        app: selenium-hub
+    spec:
+      containers:
+        - name: selenium-hub
+          image: selenium/hub:4.7.2-20221219
+          ports:
+            - containerPort: 4444
+          env:
+            - name: SE_EVENT_BUS_PUBLISH_PORT
+              value: "4442"
+            - name: SE_EVENT_BUS_SUBSCRIBE_PORT
+              value: "4443"
+```
 _Note: For mac use image : seleniarm/hub:4.7.2-20221219_
 
   **Explanation:**
@@ -102,31 +102,31 @@ This step will deploy the Selenium Grid hub in your Kubernetes cluster.
 
 6. **Start the Selenium Hub Service:**
    - Create a file named `selenium-hub-service.yaml` with the following content:
-     ```yaml
+```yaml
      apiVersion: v1
-     kind: Service
-     metadata:
-       name: selenium-hub-service
-       labels:
-         app: selenium-hub
-     spec:
-       selector:
-         app: selenium-hub
-       ports:
-         - protocol: TCP
-           port: 4444
-           targetPort: 4444
-           name: port0
-         - protocol: TCP
-           port: 4443
-           targetPort: 4443
-           name: port1
-         - protocol: TCP
-           port: 4442
-           targetPort: 4442
-           name: port2
-       type: LoadBalancer
-     ```
+kind: Service
+metadata:
+  name: selenium-hub-service
+  labels:
+    app: selenium-hub
+spec:
+  selector:
+    app: selenium-hub
+  ports:
+    - protocol: TCP
+      port: 4444
+      targetPort: 4444
+      name: port0
+    - protocol: TCP
+      port: 4443
+      targetPort: 4443
+      name: port1
+    - protocol: TCP
+      port: 4442
+      targetPort: 4442
+      name: port2
+  type: LoadBalancer
+```
 
    - Apply the service configuration using:
      ```bash
@@ -144,46 +144,40 @@ This step sets up a LoadBalancer service that exposes the Selenium Grid hub on p
 
 7. **Start the Selenium Node:**
    - Create a file named `selenium-node-chrome-deployment.yaml` with the following content:
-     ```yaml
-     apiVersion: apps/v1
-     kind: Deployment
-     metadata:
-       name: selenium-node-chrome
-     spec:
-       replicas: 1
-       selector:
-         matchLabels:
-           app: selenium-node-chrome
-       template:
-         metadata:
-           labels:
-             app: selenium-node-chrome
-         spec:
-           containers:
-           - name: selenium-node-chrome
-             image: selenium/node-chrome:latest
-             env:
-             - name: TZ
-               value: Asia/Kolkata
-             - name: SE_NODE_MAX_SESSIONS
-               value: "1"
-             - name: SE_NODE_SESSION_TIMEOUT
-               value: "21600"
-             - name: SE_NODE_OVERRIDE_MAX_SESSIONS
-               value: "true"
-             - name: SE_OPTS
-               value: --log-level FINE
-             - name: SE_EVENT_BUS_HOST
-               value: selenium-hub-service.default.svc.cluster.local
-             - name: SE_EVENT_BUS_PUBLISH_PORT
-               value: "4442"
-             - name: SE_EVENT_BUS_SUBSCRIBE_PORT
-               value: "4443"
-             ports:
-             - containerPort: 5555
-     ```
+     
+
 > Note : For Mac, change chrome Image to `seleniarm/node-chromium:latest`
 
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: selenium-node-chrome-deployment
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: selenium-node-chrome
+  template:
+    metadata:
+      labels:
+        app: selenium-node-chrome
+    spec:
+      containers:
+        - name: selenium-node-chrome
+          image: selenium/node-chrome:latest
+          env:
+            - name: SE_EVENT_BUS_HOST
+              value: selenium-hub-service.default.svc.cluster.local
+            - name: SE_EVENT_BUS_PUBLISH_PORT
+              value: "4442"
+            - name: SE_EVENT_BUS_SUBSCRIBE_PORT
+              value: "4443"
+
+
+
+
+```
 
    - Deploy the node using:
      ```bash
