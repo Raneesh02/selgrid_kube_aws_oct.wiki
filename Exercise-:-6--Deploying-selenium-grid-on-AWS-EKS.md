@@ -138,7 +138,7 @@ _Only do this if you will not proceed with further exercises. if you are proceed
      - ``helm uninstall selenium-grid``
 
    - Delete cluster along with worker nodes
-     - ``eksctl delete cluster --name selenium-grid ``
+     - ``eksctl delete cluster --name selenium-grid --region ap-south-1``
       
 
    - Go to AWS Console to see if any resources are getting used : 
