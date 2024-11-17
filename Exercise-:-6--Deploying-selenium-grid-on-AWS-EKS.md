@@ -140,9 +140,10 @@ _Only do this if you will not proceed with further exercises. if you are proceed
    - Delete cluster along with worker nodes
      - ``eksctl delete cluster --name selenium-grid --region ap-south-1``
       
+Wait for 5-10 minutes for above command to finish
 
    - Go to AWS Console to see if any resources are getting used : 
-     - Search VPCs and see if there any resources in the region which corresponds to selenium-grid and delete it
+     - Search VPCs and see if there any resources in the region which correspond to selenium-grid and delete it
      - Search EC2 and check if any instances are running
      - Search NAT gateways and delete if there is any active gateway
 
