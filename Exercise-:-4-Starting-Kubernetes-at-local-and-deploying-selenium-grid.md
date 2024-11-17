@@ -53,7 +53,7 @@ spec:
     spec:
       containers:
         - name: selenium-hub
-          image: seleniarm/hub:4.7.2-20221219
+          image: selenium/hub:4.7.2-20221219
           ports:
             - containerPort: 4444
           env:
@@ -165,7 +165,7 @@ spec:
     spec:
       containers:
         - name: selenium-node-chrome
-          image: seleniarm/node-chromium:latest
+          image: selenium/node-chrome:latest
           env:
             - name: SE_EVENT_BUS_HOST
               value: selenium-hub-service.default.svc.cluster.local
