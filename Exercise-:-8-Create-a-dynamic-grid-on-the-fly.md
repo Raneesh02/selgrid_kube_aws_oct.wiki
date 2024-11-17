@@ -6,6 +6,12 @@ This GitHub Actions workflow automates the deployment of a Helm chart to a Kuber
 - You have access to run/create github actions
 - You have access to AWS credentials (Access Key ID and Secret Access Key).
 
+Add the aws access key id and access key in the secret in the repository : 
+
+![Screenshot 2024-11-17 at 4 34 27 PM](https://github.com/user-attachments/assets/c3fbb4fc-f80d-4ede-bdc1-377bb3ecd52f)
+
+
+
 ## Step 1: Create a workflow yml
 
 Create a new actions and in the yaml include
