@@ -47,7 +47,7 @@ values.yaml
 ```
 
 image:
-  hub: "selenium/hub:4.17.0-20240123"
+  hub: "selenium/hub:4.7.2-20221219"
   chrome: "selenium/node-chrome:latest"
 
 ```
