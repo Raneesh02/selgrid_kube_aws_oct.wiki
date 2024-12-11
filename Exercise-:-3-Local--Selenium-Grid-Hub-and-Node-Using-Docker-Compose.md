@@ -81,7 +81,7 @@ This command starts the number of specified Chrome nodes and connects them to th
 
 
 
-## Step 4: Change girl URL value to localhost
+## Step 4: Change grid URL value to localhost
 
 Go to src/main/resources/configuration.properties and write localhost for gridurl value
 
